@@ -1,8 +1,19 @@
 # Grim 💀 Voice Agent for Zorin OS (X11)
 
+[![Release](https://img.shields.io/github/v/release/myaiagenticos-stack/grim?color=16A34A&labelColor=07120D)](https://github.com/myaiagenticos-stack/grim/releases/latest) [![Stars](https://img.shields.io/github/stars/myaiagenticos-stack/grim?color=16A34A&labelColor=07120D)](https://github.com/myaiagenticos-stack/grim/stargazers) [![License](https://img.shields.io/github/license/myaiagenticos-stack/grim?color=16A34A&labelColor=07120D)](LICENSE) [![CI](https://github.com/myaiagenticos-stack/grim/actions/workflows/ci.yml/badge.svg)](https://github.com/myaiagenticos-stack/grim/actions/workflows/ci.yml)
+
+**Talk to your Linux desktop — Grim listens, plans, and controls it for you. No screenshots, permission-gated, Dynamic Island UI.**
+
+- 🎙️ Voice control of apps, files, browser, system (37 voice tools)
+- 🛡️ Permission gate: full access once = never asked again (except shutdown/restart/pay)
+- 🐧 Zorin OS / X11, AT-SPI + uinput, Gemini Live + LiveKit
+
+![Grim demo](docs/demo.png)
+
+
 ## ⬇️ Download (no source code needed)
 
-**Latest release: v2026.12.20.2** — https://github.com/myaiagenticos-stack/grim/releases/tag/v2026.12.20.2
+**Latest release:** https://github.com/myaiagenticos-stack/grim/releases/latest (v2026.12.20.2 direct links below)
 
 | File | Use |
 |---|---|
@@ -169,3 +180,8 @@ See `docs/DEPARTMENTS.md` for per-capability status and `docs/AUTO-TEST.md` for 
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Usman Mirza / Mirza Cyber Hub.
+---
+## 🧬 MirzaCyberHub Ecosystem
+[GRIM](https://github.com/myaiagenticos-stack/grim) · [GRIM Network](https://github.com/myaiagenticos-stack/grim-network) · [Binary Triage](https://github.com/myaiagenticos-stack/binary-triage) · [RouterSploit 2026](https://github.com/myaiagenticos-stack/routersploit-2026) · [GRIM OSINT Hunter](https://github.com/myaiagenticos-stack/grim-osint-hunter) · [👤 Profile](https://github.com/myaiagenticos-stack)
+
+⭐ If this tool helps you, a star helps other researchers find it.
