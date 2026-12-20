@@ -1,5 +1,5 @@
 # Python >= 3.10. pyatspi comes from system (python3-pyatspi), not pip.
-python-dotenv>=1.0,<2
+python-dotenv>=1.2.4,<2
 livekit-agents>=1.8.2,<2
 livekit-plugins-google>=1.8.2,<2
 livekit-plugins-noise-cancellation>=0.3,<1
