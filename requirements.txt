@@ -15,4 +15,4 @@ Pillow>=10,<13
 mss>=9,<11  # screenshot fallback without sudo/helper (X11 capture)
 openpyxl>=3.1,<4
 PySide6-Essentials>=6.7,<7  # Grim frontend QML (Essentials only, no WebEngine bloat)
-pypdf>=4.0,<7  # PDF merge/info (hands/productivity_media.py)
+pypdf>=7.4.0,<8  # PDF merge/info (hands/productivity_media.py)
