@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Grim Browser">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17122b"/>
+      <stop offset=".55" stop-color="#090914"/>
+      <stop offset="1" stop-color="#03131c"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset=".52" stop-color="#e8e4ff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="eye" cx=".5" cy=".45" r=".65">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".28" stop-color="#67e8f9"/>
+      <stop offset=".68" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#2e1065"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="18" y="18" width="476" height="476" rx="112" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="112" fill="none" stroke="url(#rim)" stroke-width="10"/>
+  <circle cx="256" cy="256" r="188" fill="none" stroke="#8b5cf6" stroke-opacity=".34" stroke-width="3" stroke-dasharray="4 14"/>
+  <circle cx="256" cy="256" r="164" fill="none" stroke="#22d3ee" stroke-opacity=".22" stroke-width="2"/>
+  <g fill="none" stroke="url(#rim)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M256 82c-82 0-138 59-138 139 0 51 25 86 55 108v51c0 15 11 26 26 26h114c15 0 26-11 26-26v-51c30-22 55-57 55-108 0-80-56-139-138-139z" fill="#100d20" fill-opacity=".92"/>
+    <path d="M199 406v-43M256 406v-43M313 406v-43"/>
+    <path d="M143 205c22-46 61-72 113-72M369 205c-22-46-61-72-113-72" stroke-opacity=".55" stroke-width="8"/>
+  </g>
+  <circle cx="196" cy="238" r="34" fill="url(#eye)" filter="url(#glow)"/>
+  <circle cx="316" cy="238" r="34" fill="url(#eye)" filter="url(#glow)"/>
+  <path d="M256 274l-24 54h48z" fill="#e8e4ff" filter="url(#glow)"/>
+  <g stroke="#67e8f9" stroke-width="5" stroke-linecap="round" opacity=".9">
+    <path d="M92 356h48l22 22h42M420 356h-48l-22 22h-42"/>
+  </g>
+  <g fill="#67e8f9">
+    <circle cx="92" cy="356" r="8"/><circle cx="420" cy="356" r="8"/>
+    <circle cx="92" cy="156" r="6"/><circle cx="420" cy="156" r="6"/>
+  </g>
+</svg>

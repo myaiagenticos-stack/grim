@@ -1,0 +1,18 @@
+# Grim — never push secrets or local state
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+grim-memory/
+downloads/
+browser-profile/
+*.AppImage
+rust/target/
+node_modules/
+.DS_Store

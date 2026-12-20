@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Grim Browser
+Comment=Grim local Chromium browser — single window, agent controlled
+Exec=grim-browser
+Icon=grim-browser
+Terminal=false
+Categories=Network;WebBrowser;
+StartupWMClass=grim-browser
+X-GNOME-Autostart-enabled=false
