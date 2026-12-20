@@ -1,5 +1,29 @@
 # Grim 💀 Voice Agent for Zorin OS (X11)
 
+## ⬇️ Download (no source code needed)
+
+**Latest release: v2026.12.20.2** — https://github.com/myaiagenticos-stack/grim/releases/tag/v2026.12.20.2
+
+| File | Use |
+|---|---|
+| [Grim-Lite-x86_64.AppImage](https://github.com/myaiagenticos-stack/grim/releases/download/v2026.12.20.2/Grim-Lite-x86_64.AppImage) (2.4 MB) | Direct run, no install |
+| [grim_2026.12.20.2_amd64.deb](https://github.com/myaiagenticos-stack/grim/releases/download/v2026.12.20.2/grim_2026.12.20.2_amd64.deb) (1.4 MB) | Double-click install (Debian/Ubuntu/Zorin) |
+
+AppImage:
+```bash
+chmod +x Grim-Lite-x86_64.AppImage
+./Grim-Lite-x86_64.AppImage
+```
+
+.deb:
+```bash
+sudo apt install ./grim_2026.12.20.2_amd64.deb
+grim
+```
+
+First run: Grim opens its ENV dialog — paste your own LiveKit + Gemini keys
+inside Grim (never in chat). Keys stay on your machine in `~/.config/grim/.env` (0600).
+
 Version: see `VERSION`. Gemini 3.1 Flash Live (thinking minimal) +
 LiveKit. Audio only, no vision. Dynamic Island pill UI: idle small,
 expands live per real backend event (searching / folder / app /
@@ -10,10 +34,10 @@ external agent harness. 37 voice tools. Python >= 3.10 required
 
 ## AppImage (direct run) 📦
 ```bash
-chmod +x Grim-x86_64.AppImage
-./Grim-x86_64.AppImage            # Island pill -> ENV dialog first run
-./Grim-x86_64.AppImage --auto-test
-./Grim-x86_64.AppImage --backend-only
+chmod +x Grim-Lite-x86_64.AppImage
+./Grim-Lite-x86_64.AppImage            # Island pill -> ENV dialog first run
+./Grim-Lite-x86_64.AppImage --auto-test
+./Grim-Lite-x86_64.AppImage --backend-only
 ```
 Bundled: Grim + Python deps (PySide6/LiveKit). System python3
 (>=3.10) + apt tools still needed once (AppRun prints the exact
@@ -141,3 +165,7 @@ Once = ask once per exact action. Session = no repeat asks in the session. Full/
 .venv/bin/python tests/test_chief_devops.py
 ```
 See `docs/DEPARTMENTS.md` for per-capability status and `docs/AUTO-TEST.md` for the live retest.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Usman Mirza / Mirza Cyber Hub.
